@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.26-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
+  [![Release](https://img.shields.io/badge/Release-v0.1.0-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
   [![macOS](https://img.shields.io/badge/macOS-11%2B%20(Apple%20Silicon%20%26%20Intel)-111827?style=for-the-badge&logo=apple)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,11 +25,11 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.26
+## Current release highlights — v0.1.0
 
-- **Align to Selection & Adobe-Style Key Object Alignment** — Redesigned the multi-selection Alignment panel with a unified `Align To` selector (`Selection`, `Key Object`, `Safe Margin`, `Canvas Edge`) and 6 alignment actions across photos, text, shapes, graphics, groups, and mixed selections. When 2 or more objects are selected on the canvas, single-clicking any selected object pins it as the stationary **Key Object** with a bold zoom-invariant Electric Cyan highlight (and right-click `Set as Key Object` / `Clear Key Object` support), including locked elements acting as stationary anchors.
-- **Key Object Synergy for Match Size & Gap Spacing** — Active Key Object anchoring extends seamlessly to **Match Size** (`Width`, `Height`, `Both` match the exact dimensions of the Key Object without mutating it) and **Gap Spacing** (`Set Gap H` / `Set Gap V` spaces all unlocked neighbors evenly around the stationary Key Object while preserving 2D grid topology).
-- **Shortcut Reference & Context Menu Precision** — Documented the Key Object canvas gesture in Settings (`Canvas & Selection`), added `Selection` and `Key Object` actions to the canvas right-click `Align` submenu, and ensured context-menu gap actions convert spread/project spacing cleanly into the active canvas unit.
+- **macOS Standalone Distribution & Auto-Updater** — Configured dedicated macOS Universal (`Apple Silicon` + `Intel`) `.dmg` and signed `.app.tar.gz` delivery via `asrofims/AFSNSmartAlbumMac`.
+- **Full Album & Social Media Design Engine** — Includes Adaptive Smart Layout, 2D Topological Multi-Resize, Smart Magnetic Snapping, Key Object Alignment, Auto Build with EXIF Capture-Time clustering, non-destructive Photo Adjustments, and native high-resolution JPEG/PNG/PDF export.
+- **Dedicated macOS Release Pipeline** — Supports unified one-command releases (`npm run release <version>`) locally on macOS and automated `macos-latest` GitHub Actions builds.
 
 ## Highlights
 
