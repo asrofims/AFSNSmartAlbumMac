@@ -1,18 +1,25 @@
 ================================================================================
 AFSNSmartAlbum for macOS — Professional Photo Album Layout Software
-Version: 0.1.1
+Version: 0.1.2
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbumMac
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 0.1.1 ]
+[ WHAT'S NEW IN 0.1.2 ]
 --------------------------------------------------------------------------------
-* Google Sign-In Callback Reliability on macOS: Fixed an intermittent Invalid
-  sign-in callback. race condition on macOS by restoring blocking socket mode on
-  accepted localhost OAuth callback streams, waiting cleanly for delayed/chunked
-  browser HTTP requests, and ignoring empty browser preconnect sockets.
-* Desktop Auth Messaging: Updated non-desktop sign-in fallback messaging to
-  match macOS desktop conventions.
+* macOS Auto-Update Relaunch Fix: Fixed in-app updates on macOS not restarting
+  after replacing the app bundle (which caused the update badge to keep
+  reappearing). Install and Restart now cleanly releases the single-instance
+  lock and relaunches into the newly installed version, with macOS .dmg manual
+  fallback labels and permission guidance.
+* Full Cmd / Option / Delete Shortcut Reliability: Fixed Cmd+Option+C (Fit Text
+  Frame to Content) and Cmd+Option+V (Paste to All Spreads) on macOS via
+  physical key code matching (e.code), enabled MacBook delete (Backspace) in
+  Spread Drawer and Project Tabs, and cleared modifier states on window.blur
+  (Cmd+Tab) to prevent sticky snapping bypass or duplicate modes.
+* Complete macOS Shortcut Labels: Updated remaining shortcut labels across
+  Help/Tutorial dialogs, Settings notes, Snapping hints, and Photo Drag-and-Drop
+  overlays to display Cmd and Option consistently on macOS.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
