@@ -14,9 +14,11 @@ Author: AFSN - Asrofims
   Topological Multi-Resize, Smart Magnetic Snapping, Key Object Alignment, Auto
   Build with EXIF Capture-Time clustering, non-destructive Photo Adjustments,
   and native high-resolution JPEG/PNG/PDF export.
-* Dedicated macOS Release Pipeline: Supports unified one-command releases (npm
-  run release <version>) locally on macOS and automated macos-latest GitHub
-  Actions builds.
+* Native macOS Experience: Built-in macOS Keychain encrypted session/license
+  storage, macOS System Fonts (~/Library/Fonts &
+  /System/Library/Fonts/Supplemental), native macOS Menu Bar (Cmd+C/V/X/A/Z/Q),
+  Finder .afsn file opening, AppKit NSColorSampler Eyedropper, and Cmd/Option
+  shortcuts.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
@@ -28,6 +30,25 @@ Built with a high-performance Rust core (Tauri 2) and an interactive React/Konva
 design canvas, AFSNSmartAlbum streamlines multi-page photo book creation with 
 sub-millimeter precision, smart magnetic snapping, and instantaneous layout 
 generation.
+
+
+[ 1B. MACOS INSTALLATION (FIRST-TIME LAUNCH) ]
+--------------------------------------------------------------------------------
+NOTE: Current macOS builds are not yet Apple Developer notarized. On first
+launch, macOS Gatekeeper may show "AFSNSmartAlbum is damaged and can't be
+opened" or "Apple could not verify AFSNSmartAlbum". Follow these steps once:
+
+  1. Download AFSNSmartAlbum_<version>_universal.dmg from:
+     https://github.com/asrofims/AFSNSmartAlbumMac/releases
+     (Supports both Apple Silicon M1-M4 and Intel Macs natively.)
+  2. Open the .dmg and drag AFSNSmartAlbum.app into your Applications folder.
+  3. Recommended (Terminal - works on all macOS including Sequoia 15+):
+     Open Terminal and run:
+       xattr -cr /Applications/AFSNSmartAlbum.app
+     Then open AFSNSmartAlbum normally from Applications.
+  4. Alternative (System Settings - without Terminal):
+     Try opening the app once, dismiss the warning (do NOT click Move to Trash),
+     then open System Settings -> Privacy & Security -> Security -> Open Anyway.
 
 
 [ 2. SYSTEM REQUIREMENTS ]
