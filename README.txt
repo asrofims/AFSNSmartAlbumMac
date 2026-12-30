@@ -1,24 +1,18 @@
 ================================================================================
 AFSNSmartAlbum for macOS — Professional Photo Album Layout Software
-Version: 0.1.0
+Version: 0.1.1
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbumMac
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 0.1.0 ]
+[ WHAT'S NEW IN 0.1.1 ]
 --------------------------------------------------------------------------------
-* macOS Standalone Distribution & Auto-Updater: Configured dedicated macOS
-  Universal (Apple Silicon + Intel) .dmg and signed .app.tar.gz delivery via
-  asrofims/AFSNSmartAlbumMac.
-* Full Album & Social Media Design Engine: Includes Adaptive Smart Layout, 2D
-  Topological Multi-Resize, Smart Magnetic Snapping, Key Object Alignment, Auto
-  Build with EXIF Capture-Time clustering, non-destructive Photo Adjustments,
-  and native high-resolution JPEG/PNG/PDF export.
-* Native macOS Experience: Built-in macOS Keychain encrypted session/license
-  storage, macOS System Fonts (~/Library/Fonts &
-  /System/Library/Fonts/Supplemental), native macOS Menu Bar (Cmd+C/V/X/A/Z/Q),
-  Finder .afsn file opening, AppKit NSColorSampler Eyedropper, and Cmd/Option
-  shortcuts.
+* Google Sign-In Callback Reliability on macOS: Fixed an intermittent Invalid
+  sign-in callback. race condition on macOS by restoring blocking socket mode on
+  accepted localhost OAuth callback streams, waiting cleanly for delayed/chunked
+  browser HTTP requests, and ignoring empty browser preconnect sockets.
+* Desktop Auth Messaging: Updated non-desktop sign-in fallback messaging to
+  match macOS desktop conventions.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
