@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v0.1.0-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
+  [![Release](https://img.shields.io/badge/Release-v0.1.1-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
   [![macOS](https://img.shields.io/badge/macOS-11%2B%20(Apple%20Silicon%20%26%20Intel)-111827?style=for-the-badge&logo=apple)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -41,11 +41,10 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v0.1.0
+## Current release highlights — v0.1.1
 
-- **macOS Standalone Distribution & Auto-Updater** — Configured dedicated macOS Universal (`Apple Silicon` + `Intel`) `.dmg` and signed `.app.tar.gz` delivery via `asrofims/AFSNSmartAlbumMac`.
-- **Full Album & Social Media Design Engine** — Includes Adaptive Smart Layout, 2D Topological Multi-Resize, Smart Magnetic Snapping, Key Object Alignment, Auto Build with EXIF Capture-Time clustering, non-destructive Photo Adjustments, and native high-resolution JPEG/PNG/PDF export.
-- **Native macOS Experience** — Built-in macOS Keychain encrypted session/license storage, macOS System Fonts (`~/Library/Fonts` & `/System/Library/Fonts/Supplemental`), native macOS Menu Bar (`Cmd+C/V/X/A/Z/Q`), Finder `.afsn` file opening, AppKit `NSColorSampler` Eyedropper, and `Cmd`/`Option` shortcuts.
+- **Google Sign-In Callback Reliability on macOS** — Fixed an intermittent `Invalid sign-in callback.` race condition on macOS by restoring blocking socket mode on accepted localhost OAuth callback streams, waiting cleanly for delayed/chunked browser HTTP requests, and ignoring empty browser preconnect sockets.
+- **Desktop Auth Messaging** — Updated non-desktop sign-in fallback messaging to match macOS desktop conventions.
 
 ## Highlights
 
