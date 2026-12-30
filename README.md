@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v0.1.2-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
+  [![Release](https://img.shields.io/badge/Release-v0.1.3-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
   [![macOS](https://img.shields.io/badge/macOS-11%2B%20(Apple%20Silicon%20%26%20Intel)-111827?style=for-the-badge&logo=apple)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -41,11 +41,9 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v0.1.2
+## Current release highlights — v0.1.3
 
-- **macOS Auto-Update Relaunch Fix** — Fixed in-app updates on macOS not restarting after replacing the app bundle (which caused the update badge to keep reappearing). `Install and Restart` now cleanly releases the single-instance lock and relaunches into the newly installed version, with macOS `.dmg` manual fallback labels and permission guidance.
-- **Full `Cmd` / `Option` / `Delete` Shortcut Reliability** — Fixed `Cmd+Option+C` (Fit Text Frame to Content) and `Cmd+Option+V` (Paste to All Spreads) on macOS via physical key code matching (`e.code`), enabled MacBook `delete` (`Backspace`) in Spread Drawer and Project Tabs, and cleared modifier states on `window.blur` (`Cmd+Tab`) to prevent sticky snapping bypass or duplicate modes.
-- **Complete macOS Shortcut Labels** — Updated remaining shortcut labels across Help/Tutorial dialogs, Settings notes, Snapping hints, and Photo Drag-and-Drop overlays to display `Cmd` and `Option` consistently on macOS.
+- **Reliable macOS OS Identification on First Launch** — Resolved a startup timing race where an initial device registration ping could report `UNKNOWN` before async app metadata finished loading. Telemetry now resolves `MACOS` synchronously from Tauri OS plugin internals so macOS devices are accurately identified from launch #1.
 
 ## Highlights
 
