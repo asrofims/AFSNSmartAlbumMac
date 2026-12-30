@@ -17,6 +17,22 @@
 
 ---
 
+## macOS Installation (First-Time Launch)
+
+> [!NOTE]
+> Current macOS releases are **not yet Apple Developer notarized**. On first launch, macOS Gatekeeper may display *"AFSNSmartAlbum is damaged and can't be opened"* or *"Apple could not verify AFSNSmartAlbum"*. You only need to allow the app once using either method below.
+
+1. Download **`AFSNSmartAlbum_<version>_universal.dmg`** from [Releases](https://github.com/asrofims/AFSNSmartAlbumMac/releases) (runs natively on **Apple Silicon M1–M4** and **Intel Mac**).
+2. Open the `.dmg` and drag **`AFSNSmartAlbum.app`** into **`Applications`**.
+3. **Option A — Terminal (recommended, works on all macOS including Sequoia 15+):**
+   ```bash
+   xattr -cr /Applications/AFSNSmartAlbum.app
+   ```
+   Then launch **AFSNSmartAlbum** normally from **Applications**.
+4. **Option B — System Settings (no Terminal):** try opening the app once, dismiss the alert *(do not click Move to Trash)*, then go to **System Settings → Privacy & Security → Security** and click **Open Anyway**.
+
+---
+
 ## Two focused design modes
 
 | Photo Album | Social Media |
@@ -29,7 +45,7 @@
 
 - **macOS Standalone Distribution & Auto-Updater** — Configured dedicated macOS Universal (`Apple Silicon` + `Intel`) `.dmg` and signed `.app.tar.gz` delivery via `asrofims/AFSNSmartAlbumMac`.
 - **Full Album & Social Media Design Engine** — Includes Adaptive Smart Layout, 2D Topological Multi-Resize, Smart Magnetic Snapping, Key Object Alignment, Auto Build with EXIF Capture-Time clustering, non-destructive Photo Adjustments, and native high-resolution JPEG/PNG/PDF export.
-- **Dedicated macOS Release Pipeline** — Supports unified one-command releases (`npm run release <version>`) locally on macOS and automated `macos-latest` GitHub Actions builds.
+- **Native macOS Experience** — Built-in macOS Keychain encrypted session/license storage, macOS System Fonts (`~/Library/Fonts` & `/System/Library/Fonts/Supplemental`), native macOS Menu Bar (`Cmd+C/V/X/A/Z/Q`), Finder `.afsn` file opening, AppKit `NSColorSampler` Eyedropper, and `Cmd`/`Option` shortcuts.
 
 ## Highlights
 
