@@ -1,25 +1,17 @@
 ================================================================================
 AFSNSmartAlbum for macOS — Professional Photo Album Layout Software
-Version: 0.1.2
+Version: 0.1.3
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbumMac
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 0.1.2 ]
+[ WHAT'S NEW IN 0.1.3 ]
 --------------------------------------------------------------------------------
-* macOS Auto-Update Relaunch Fix: Fixed in-app updates on macOS not restarting
-  after replacing the app bundle (which caused the update badge to keep
-  reappearing). Install and Restart now cleanly releases the single-instance
-  lock and relaunches into the newly installed version, with macOS .dmg manual
-  fallback labels and permission guidance.
-* Full Cmd / Option / Delete Shortcut Reliability: Fixed Cmd+Option+C (Fit Text
-  Frame to Content) and Cmd+Option+V (Paste to All Spreads) on macOS via
-  physical key code matching (e.code), enabled MacBook delete (Backspace) in
-  Spread Drawer and Project Tabs, and cleared modifier states on window.blur
-  (Cmd+Tab) to prevent sticky snapping bypass or duplicate modes.
-* Complete macOS Shortcut Labels: Updated remaining shortcut labels across
-  Help/Tutorial dialogs, Settings notes, Snapping hints, and Photo Drag-and-Drop
-  overlays to display Cmd and Option consistently on macOS.
+* Reliable macOS OS Identification on First Launch: Resolved a startup timing
+  race where an initial device registration ping could report UNKNOWN before
+  async app metadata finished loading. Telemetry now resolves MACOS
+  synchronously from Tauri OS plugin internals so macOS devices are accurately
+  identified from launch #1.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
