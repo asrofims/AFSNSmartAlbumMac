@@ -1,17 +1,26 @@
 ================================================================================
 AFSNSmartAlbum for macOS — Professional Photo Album Layout Software
-Version: 0.1.3
+Version: 0.1.4
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbumMac
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 0.1.3 ]
+[ WHAT'S NEW IN 0.1.4 ]
 --------------------------------------------------------------------------------
-* Reliable macOS OS Identification on First Launch: Resolved a startup timing
-  race where an initial device registration ping could report UNKNOWN before
-  async app metadata finished loading. Telemetry now resolves MACOS
-  synchronously from Tauri OS plugin internals so macOS devices are accurately
-  identified from launch #1.
+* Calibrated Zoom Sensitivity for Mouse, Magic Mouse & Trackpad: Improved
+  scroll-wheel and gesture zoom responsiveness across the Editor Canvas,
+  Album/Post Preview Grid, and Crop Mode so external scroll wheels, Apple Magic
+  Mouse, and MacBook Trackpads zoom smoothly and accurately without sudden
+  overshooting.
+* Reliable Non-Blocking macOS Save As & File Dialogs: Upgraded Save As, Export
+  Package (.zip), Open Project, Photo Import/Relink, Export Folder, and
+  Template/AI dialogs to native non-blocking macOS sheets and offloaded project
+  save writes to background workers—resolving intermittent freezes when saving
+  projects on macOS.
+* Dynamic Decorative Frame Categories & Refined Assets Filters: Added dynamic
+  catalog-derived category filtering for Decorative Frames and separated the All
+  Layouts | 1 Photo | Multi-Photo layout filter bar from the scrollable category
+  strip across Frames, Elements, Icons, and Stock.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
