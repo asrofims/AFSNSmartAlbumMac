@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v0.1.3-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
+  [![Release](https://img.shields.io/badge/Release-v0.1.4-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
   [![macOS](https://img.shields.io/badge/macOS-11%2B%20(Apple%20Silicon%20%26%20Intel)-111827?style=for-the-badge&logo=apple)](https://github.com/asrofims/AFSNSmartAlbumMac/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -41,9 +41,11 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v0.1.3
+## Current release highlights — v0.1.4
 
-- **Reliable macOS OS Identification on First Launch** — Resolved a startup timing race where an initial device registration ping could report `UNKNOWN` before async app metadata finished loading. Telemetry now resolves `MACOS` synchronously from Tauri OS plugin internals so macOS devices are accurately identified from launch #1.
+- **Calibrated Zoom Sensitivity for Mouse, Magic Mouse & Trackpad** — Improved scroll-wheel and gesture zoom responsiveness across the Editor Canvas, Album/Post Preview Grid, and Crop Mode so external scroll wheels, Apple Magic Mouse, and MacBook Trackpads zoom smoothly and accurately without sudden overshooting.
+- **Reliable Non-Blocking macOS Save As & File Dialogs** — Upgraded Save As, Export Package (`.zip`), Open Project, Photo Import/Relink, Export Folder, and Template/AI dialogs to native non-blocking macOS sheets and offloaded project save writes to background workers—resolving intermittent freezes when saving projects on macOS.
+- **Dynamic Decorative Frame Categories & Refined Assets Filters** — Added dynamic catalog-derived category filtering for Decorative Frames and separated the `All Layouts | 1 Photo | Multi-Photo` layout filter bar from the scrollable category strip across Frames, Elements, Icons, and Stock.
 
 ## Highlights
 
